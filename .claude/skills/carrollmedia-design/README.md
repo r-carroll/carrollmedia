@@ -344,8 +344,10 @@ is set in type: `CARROLLMEDIA` in Archivo 800, uppercase, `0.15em` tracking, wit
 the second half dropped to `--dim` (or `--record-text` on a sales page). See
 `guidelines/wordmark.card.html`. **Ask before any mark is designed.**
 
-The only vector asset in the project is `assets/favicon.svg`, carried over from
-the source folder.
+The favicon is the **tally dot**: a `--record` circle on an `--ink` square with a
+5px radius (`public/favicon.svg`, with `favicon.ico` and a full-bleed
+`apple-icon.png` rendered from it). It is not a logo mark. It reuses the one hue
+and the one round shape, so do not grow it into one.
 
 ---
 
