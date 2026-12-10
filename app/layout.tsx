@@ -19,7 +19,10 @@ export const metadata: Metadata = {
     template: '%s — CarrollMedia',
   },
   description: site.description,
-  icons: '/favicon.svg',
+  icons: {
+    icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }, { url: '/favicon.ico', sizes: '48x48' }],
+    apple: '/apple-icon.png',
+  },
   openGraph: {
     title,
     description: site.description,
