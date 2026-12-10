@@ -34,7 +34,7 @@ export default function FounderPage() {
               Ryan Carroll has spent ten years building software in insurance and healthcare, at Nationwide, CoverMyMeds and Form Health. CarrollMedia brings that engineering to local businesses.
             </p>
             <p className="text-body" style={{ color: 'var(--color-muted-foreground)', margin: '0 0 var(--space-xl)', maxWidth: 'var(--copy-measure)' }}>
-              It&apos;s why the prices are published, why the accounts are yours in writing, and why we build our own product, Tradely, rather than only writing about other people&apos;s software.
+              It&apos;s why every price is fixed before we start, why the accounts are yours in writing, and why we build our own product, Tradely, rather than only writing about other people&apos;s software.
             </p>
             <div className="cm-row">
               <Tag tone="signal">SOFTWARE ENGINEERING</Tag>

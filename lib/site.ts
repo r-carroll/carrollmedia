@@ -1,3 +1,5 @@
+import { showPrices } from './pricing'
+
 export const site = {
   name: 'CarrollMedia',
   url: 'https://carrollmedia.dev',
@@ -10,7 +12,7 @@ export const site = {
 
 export const nav = [
   { href: '/work', label: 'Work' },
-  { href: '/pricing', label: 'Pricing' },
+  { href: '/pricing', label: showPrices ? 'Pricing' : 'Services' },
   { href: '/about', label: 'About' },
   { href: '/labs', label: 'Labs' },
 ] as const

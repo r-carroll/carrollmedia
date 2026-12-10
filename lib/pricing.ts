@@ -6,6 +6,11 @@
  * pricesConfirmed is false the pricing page says so above the builder. */
 export const pricesConfirmed = true
 
+/* Off while prices are held back from the public site. The figures below stay
+ * the source of truth; with this false no page prints a dollar amount of ours
+ * and Pricing reads as Services. Flip it back to publish them again. */
+export const showPrices = false
+
 export type Build = {
   id: string
   name: string
@@ -40,7 +45,7 @@ export const builds: Build[] = [
   {
     id: 'standard',
     name: 'Standard',
-    who: 'A full business site. Clean design, light motion, and content you can edit yourself.',
+    who: 'A full business site. Clean design and light motion.',
     price: 3000,
     weeks: '2–3 WKS',
     shootIncluded: true,

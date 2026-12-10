@@ -115,9 +115,9 @@ export default function LabsPage() {
       <Section frame={600} label="This site / このサイト" ground="surface" meta={'DESIGN EXPERIMENTS\nTHAT SHIPPED HERE'}>
         <div className="cm-autogrid cm-autogrid--240">
           <WorkCard frame={601} client="Scroll-scrubbed plate" sector="Interaction — the visitor operates the drone shot" status="Experiment" image="/aerial/aerial-02.jpg" />
-          <WorkCard frame={602} client="Hover plate index" sector="Interaction — carried into the work index" status="Shipped" />
-          <WorkCard frame={603} client="Frame-counter layout" sector="Typography — slate rail as page structure" status="Shipped" />
-          <WorkCard frame={604} client="Grade ladder" sector="Colour — one plate, three grades" status="Experiment" />
+          <WorkCard frame={602} client="Hover plate index" sector="Interaction — carried into the work index" status="Shipped" image="/labs/hover-plate.jpg" />
+          <WorkCard frame={603} client="Frame-counter layout" sector="Typography — slate rail as page structure" status="Shipped" image="/labs/frame-rail.jpg" />
+          <WorkCard frame={604} client="Grade ladder" sector="Colour — one plate, three grades" status="Experiment" image="/labs/grade-ladder.jpg" />
         </div>
       </Section>
     </>
