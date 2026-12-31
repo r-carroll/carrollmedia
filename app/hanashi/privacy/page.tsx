@@ -16,7 +16,7 @@ const list = { ...body, paddingLeft: 'var(--space-lg)' }
 
 export default function HanashiPrivacyPage() {
   return (
-    <Section frame={101} label="Hanashi" meta={'VERSION 2\nEFFECTIVE\nDECEMBER 24, 2026'}>
+    <Section frame={101} label="Hanashi" meta={'VERSION 3\nEFFECTIVE\nDECEMBER 31, 2026'}>
       <h1 className="text-h1" style={{ margin: '0 0 var(--space-lg)' }}>Hanashi Privacy Policy</h1>
 
       <p className="text-body" style={body}>
@@ -31,7 +31,10 @@ export default function HanashiPrivacyPage() {
 
       <h2 className="text-h3" style={heading}>The short version</h2>
       <ul className="text-body" style={list}>
-        <li>Everything Hanashi keeps stays on your iPhone or PC. We don&apos;t receive it.</li>
+        <li>
+          What Hanashi keeps stays on your iPhone or PC. We receive some of it only if you choose to share
+          trial data (section 4).
+        </li>
         <li>
           On iPhone, Hanashi sends a call&apos;s text to Apple&apos;s Private Cloud Compute to read it, which
           doesn&apos;t keep it. On Windows, calls are read by models that run on your PC, and the text
@@ -40,7 +43,10 @@ export default function HanashiPrivacyPage() {
         <li>Hanashi never sends audio anywhere.</li>
         <li>Hanashi reads a call with a partner, or records their side, only after you tell it your partner agreed.</li>
         <li>You can see everything Hanashi keeps, and delete it all, in Your data.</li>
-        <li>No ads, no tracking, no analytics, and nothing is sold or shared.</li>
+        <li>
+          No ads, no tracking, and nothing is sold. The only usage information the app sends us is trial data
+          you choose to share.
+        </li>
       </ul>
 
       <h2 className="text-h3" style={heading}>1. Where your conversations come from</h2>
@@ -98,9 +104,11 @@ export default function HanashiPrivacyPage() {
         marked as from a withdrawn call.
       </p>
       <p className="text-body" style={body}>
-        On iPhone, your partner&apos;s words leave your device only as part of the call text sent to Private
-        Cloud Compute (section 4). On Windows, they don&apos;t leave your PC. On both, they&apos;re kept only
-        as the short quotes and card sentences above, and in recordings you made with their agreement.
+        On iPhone, a call&apos;s text, including your partner&apos;s side, is sent to Private Cloud Compute
+        to be read (section 4). On Windows, it doesn&apos;t leave your PC. On both, your partner&apos;s words
+        are kept only as the words found, short quotes and card sentences above, and in recordings you made
+        with their agreement. If you share trial data, the words found can include words your partner used,
+        but never their sentences.
       </p>
 
       <h2 className="text-h3" style={heading}>4. What leaves your device</h2>
@@ -126,8 +134,39 @@ export default function HanashiPrivacyPage() {
         <li>Calls are read on your PC. Their text isn&apos;t sent to us, to Apple, or to any other service.</li>
       </ul>
       <p className="text-body" style={body}>
-        <strong>Nothing else.</strong> Hanashi has no servers of its own. It doesn&apos;t send audio,
-        contacts, location or anything about your device to us or anyone else.
+        <strong>Nothing else, unless you choose to share trial data.</strong> Hanashi doesn&apos;t send
+        audio, contacts or location to us or anyone else.
+      </p>
+
+      <h3 className="text-label" style={subheading}>Optional trial data, on iPhone and Windows</h3>
+      <p className="text-body" style={body}>
+        Hanashi is in a trial, and you can choose to share how it goes. Nothing is shared unless you choose
+        Share once a week, during setup or in Your data, or tap Send my data. You can turn weekly sharing
+        off at any time. Hanashi works the same either way.
+      </p>
+      <p className="text-body" style={body}>What is sent:</p>
+      <ul className="text-body" style={list}>
+        <li>A random ID for this install instead of your name. A new one is made if you delete your data.</li>
+        <li>Counts, such as days opened, calls read each week, cards suggested and kept, and reviews.</li>
+        <li>Your languages, level, pace and whether you record calls or use Granola, the app version, and whether it&apos;s iPhone or Windows.</li>
+        <li>For each call read: its ID, its dates, and the words and short phrases found, with their meanings, line numbers and why each was picked.</li>
+        <li>
+          Your answers and corrections on those words, with the time of each, including a word you typed
+          because Hanashi missed it. For a mistake it suggested correcting, only the kind (such as
+          &ldquo;preposition&rdquo;), the name of the rule and your answer. For a stronger word it
+          suggested, the suggested word, its meaning and your answer.
+        </li>
+      </ul>
+      <p className="text-body" style={body}>
+        What is never sent: recordings, transcripts, sentences or quotes from a call (yours or your
+        partner&apos;s), call titles, and what you typed to explain a moment.
+      </p>
+      <p className="text-body" style={body}>
+        Trial data goes to a server we run on Cloudflare, and is stored there. We use it to see which words
+        helped and to improve Hanashi. Like any internet connection, sending it shows Cloudflare your IP
+        address; we don&apos;t store it with your trial data. If your copy of the Windows app has nowhere to
+        send trial data, it offers Save my data to a file instead. The file stays on your PC unless you send
+        it to someone yourself.
       </p>
       <p className="text-body" style={body}>
         <strong>Test builds.</strong> If you test Hanashi through Apple&apos;s TestFlight or the Microsoft
@@ -148,8 +187,12 @@ export default function HanashiPrivacyPage() {
         backup settings.
       </p>
       <p className="text-body" style={body}>
-        Because we don&apos;t receive your data, we have none to delete on our side, except crash reports and
-        feedback sent through TestFlight or the Microsoft Store, which we&apos;ll delete if you ask.
+        Delete all my data doesn&apos;t remove trial data you already sent. To have us delete it, email{' '}
+        <a href={`mailto:${contact}`} className="cm-link">{contact}</a> with your random install ID. The ID is
+        in the file you get when you save a copy of your trial data, so save one before you delete your data
+        from the device. If you never shared trial data, we have nothing of yours to delete except crash
+        reports and feedback sent through TestFlight or the Microsoft Store, which we&apos;ll also delete if
+        you ask.
       </p>
 
       <h2 className="text-h3" style={heading}>6. Children</h2>
@@ -160,8 +203,8 @@ export default function HanashiPrivacyPage() {
       <h2 className="text-h3" style={heading}>7. Your rights</h2>
       <p className="text-body" style={body}>
         Depending on where you live, you may have rights to see, correct or delete personal data, or to
-        object to its use. Since your data stays on your device, you can do most of this yourself in Your
-        data. For anything else, email us.
+        object to its use. For what&apos;s on your device, you can do most of this yourself in Your data. For
+        trial data you shared, or anything else, email us.
       </p>
 
       <h2 className="text-h3" style={heading}>8. Changes</h2>
